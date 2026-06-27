@@ -5,6 +5,7 @@ import java.util.Date;
 
 public class PersonaDto implements Serializable {
     private Long id;
+    private String cedula;
     private String nombres;
     private String apellidos;
     private String correo;
@@ -122,5 +123,33 @@ public class PersonaDto implements Serializable {
 
     public void setFechaEliminado(Date fechaEliminado) {
         this.fechaEliminado = fechaEliminado;
+    }
+
+    public String getCedula() {
+        return cedula;
+    }
+
+    public void setCedula(String cedula) {
+        this.cedula = cedula;
+    }
+
+    @Override
+    public String toString() {
+        return "PersonaDto{" +
+                "id=" + id +
+                ", cedula='" + cedula + '\'' +
+                ", nombres='" + nombres + '\'' +
+                ", apellidos='" + apellidos + '\'' +
+                ", correo='" + correo + '\'' +
+                ", telefono='" + telefono + '\'' +
+                ", direccion='" + direccion + '\'' +
+                ", estado='" + estado + '\'' +
+                ", usuarioCreacion='" + usuarioCreacion + '\'' +
+                ", usuarioEdicion='" + usuarioEdicion + '\'' +
+                ", usuarioEliminado='" + usuarioEliminado + '\'' +
+                ", fechaCreacion=" + fechaCreacion +
+                ", fechaEdicion=" + fechaEdicion +
+                ", fechaEliminado=" + fechaEliminado +
+                '}';
     }
 }

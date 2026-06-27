@@ -9,7 +9,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/administrativo_financiero
     username: postgres
-    password: postgres
+    password: admin
     driver-class-name: org.postgresql.Driver
   jackson:
     date-format: yyyy-MM-dd HH:mm:ss

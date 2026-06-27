@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.3.final using JasperReports Library version 6.20.3-415f9428cffdb6805c6f85bbb29ebaf18813a2ab  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Blank" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="08259b41-639a-413f-ba53-40ee03a47e5f">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="New Data Adapter"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT 
+    codigo, 
+    descripcion, 
+    id_nivel, 
+    tipo, 
+    debitos, 
+    creditos
+FROM capacitacion.cuentas_contables
+ORDER BY codigo ASC]]>
+	</queryString>
+	<field name="codigo" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="codigo"/>
+		<property name="com.jaspersoft.studio.field.label" value="codigo"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="cuentas_contables"/>
+	</field>
+	<field name="descripcion" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="descripcion"/>
+		<property name="com.jaspersoft.studio.field.label" value="descripcion"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="cuentas_contables"/>
+	</field>
+	<field name="id_nivel" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_nivel"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_nivel"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="cuentas_contables"/>
+	</field>
+	<field name="tipo" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="tipo"/>
+		<property name="com.jaspersoft.studio.field.label" value="tipo"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="cuentas_contables"/>
+	</field>
+	<field name="debitos" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="debitos"/>
+		<property name="com.jaspersoft.studio.field.label" value="debitos"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="cuentas_contables"/>
+	</field>
+	<field name="creditos" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="creditos"/>
+		<property name="com.jaspersoft.studio.field.label" value="creditos"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="cuentas_contables"/>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="95" height="30" uuid="fe4c5a58-3108-4caa-8158-da41b5e95e5d">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fe8ede29-fdce-4849-bedd-2cb8a5018521"/>
+				</reportElement>
+				<text><![CDATA[codigo]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="95" y="0" width="92" height="30" uuid="473fad90-46c4-4dbb-83b0-1c5aab0d57e6">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="179a491d-6a69-4c35-9a94-3673dc4df1fb"/>
+				</reportElement>
+				<text><![CDATA[descripcion]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="187" y="0" width="92" height="30" uuid="d604f599-bde7-4030-bd6d-b3131fc3c686">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c1585725-b7c6-4811-8aa4-9577297407e5"/>
+				</reportElement>
+				<text><![CDATA[id_nivel]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="279" y="0" width="92" height="30" uuid="89d30f29-4a02-4782-b5c8-475e93015140">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="462cfd00-2e7a-4145-b36c-8d852a6c0149"/>
+				</reportElement>
+				<text><![CDATA[tipo]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="371" y="0" width="92" height="30" uuid="d5e46512-6e2c-47fe-bed6-b06b75949ea3">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b431aeeb-ce43-43c4-8d31-7ecea9e5b857"/>
+				</reportElement>
+				<text><![CDATA[debitos]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="463" y="0" width="92" height="30" uuid="a0e8563a-fba2-4110-af62-0a332af8a2e6">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4125f92e-55b7-48f5-bbf9-567acf863454"/>
+				</reportElement>
+				<text><![CDATA[creditos]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="95" height="30" uuid="7d4d45f2-6016-4203-85a1-bd8c0b8ad4f6">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fe8ede29-fdce-4849-bedd-2cb8a5018521"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{codigo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="95" y="0" width="92" height="30" uuid="d039800b-03b9-45e6-a867-8297dcee1aeb">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="179a491d-6a69-4c35-9a94-3673dc4df1fb"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{descripcion}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="187" y="0" width="92" height="30" uuid="03385021-1bb5-4637-8f90-886d1aa9a2b0">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="c1585725-b7c6-4811-8aa4-9577297407e5"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{id_nivel}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="279" y="0" width="92" height="30" uuid="9a51a86d-0874-4dad-a568-62c3d1dc6304">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="462cfd00-2e7a-4145-b36c-8d852a6c0149"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{tipo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="371" y="0" width="92" height="30" uuid="425cfa05-c514-4a64-99d5-b9e621bed835">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b431aeeb-ce43-43c4-8d31-7ecea9e5b857"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{debitos}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="463" y="0" width="92" height="30" uuid="41e7b8b5-1042-446d-8886-52ce24fa50d3">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4125f92e-55b7-48f5-bbf9-567acf863454"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{creditos}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
